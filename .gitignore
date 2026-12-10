@@ -1,0 +1,5 @@
+# Keep personal/family plans out of this public skill repository
+plans/
+
+# OS / editor noise
+.DS_Store
